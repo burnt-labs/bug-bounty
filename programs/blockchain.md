@@ -39,8 +39,8 @@ For the fork versions in the current mainnet release, the bases are:
 
 | Fork tag | Upstream base |
 | -------- | ------------- |
-| `burnt-labs/wasmd@v0.61.14-xion.3` | `CosmWasm/wasmd@v0.61.14` |
-| `burnt-labs/tokenfactory@v0.53.4-xion.3` | `strangelove-ventures/tokenfactory@dacc99329b029248b965dcb025c869bc5cd7296d` (`v0.50.7-wasmvm2`) |
+| `burnt-labs/wasmd@v0.70.6-xion.1` | `CosmWasm/wasmd@v0.70.6` |
+| `burnt-labs/tokenfactory@v0.55.0-xion.1` | `strangelove-ventures/tokenfactory@dacc99329b029248b965dcb025c869bc5cd7296d` (`v0.50.7-wasmvm2`) |
 
 Before a new mainnet fork tag replaces one of these mappings, this table must be
 updated in the same change to name that fork tag's upstream base tag or exact
