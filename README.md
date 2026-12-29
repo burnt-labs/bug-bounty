@@ -15,7 +15,7 @@ applies.
 
 | Program | Covers |
 | ------- | ------ |
-| [Blockchain / DLT](programs/blockchain.md) | XION chain node, custom Cosmos SDK modules, the forks the node builds against, abstract account system, ZK proof verification bindings |
+| [Blockchain / DLT](programs/blockchain.md) | XION chain node, custom Cosmos SDK modules, XION's `wasmd` fork, abstract account system, ZK proof verification bindings |
 | [Core Protocol Contracts](programs/contracts.md) | The account and treasury contracts |
 | [Applications and SDKs](programs/applications.md) | Production applications operated by Burnt Labs, and the `xion.js` client SDK |
 | [Websites](programs/websites.md) | Informational and marketing web properties, at a lower tier |
