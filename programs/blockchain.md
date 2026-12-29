@@ -15,7 +15,6 @@ this program.
 | [`burnt-labs/xion`](https://github.com/burnt-labs/xion) | XION chain node and all custom Cosmos SDK modules, including the vendored `x/abstractaccount` module and authenticator contract infrastructure |
 | [`burnt-labs/barretenberg-go`](https://github.com/burnt-labs/barretenberg-go) | Go bindings and proof verification wrappers for the Barretenberg ZK proving library |
 | [`burnt-labs/wasmd`](https://github.com/burnt-labs/wasmd) | XION's fork of `CosmWasm/wasmd` — the contract execution module. **Burnt Labs' patches only** |
-| [`burnt-labs/tokenfactory`](https://github.com/burnt-labs/tokenfactory) | XION's fork of `strangelove-ventures/tokenfactory`. **Burnt Labs' patches only** |
 
 Scope applies to the current mainnet release. Findings affecting only deprecated
 or end-of-life versions, or already remediated in the currently deployed mainnet
@@ -24,9 +23,9 @@ Verify exploitability against the currently deployed version before submitting.
 
 ### Fork Scope
 
-The last two repositories are forks the chain node builds against through
-`replace` directives in [`burnt-labs/xion`](https://github.com/burnt-labs/xion)'s
-`go.mod`. They ship on mainnet under `-xion.N` version tags.
+`burnt-labs/wasmd` is a fork the chain node builds against through a `replace`
+directive in [`burnt-labs/xion`](https://github.com/burnt-labs/xion)'s `go.mod`.
+It ships on mainnet under `-xion.N` version tags.
 
 **Only the delta between the fork and its upstream base is in scope.** When the
 fork tag extends an upstream release tag, remove the `-xion.N` suffix to identify
@@ -35,12 +34,11 @@ commit named in the mapping table below as the base. A finding that reproduces
 on the unmodified upstream base belongs to the upstream project, not to this
 program, and is not eligible here regardless of its impact on XION.
 
-For the fork versions in the current mainnet release, the bases are:
+For the fork version in the current mainnet release, the base is:
 
 | Fork tag | Upstream base |
 | -------- | ------------- |
-| `burnt-labs/wasmd@v0.61.14-xion.3` | `CosmWasm/wasmd@v0.61.14` |
-| `burnt-labs/tokenfactory@v0.53.4-xion.3` | `strangelove-ventures/tokenfactory@dacc99329b029248b965dcb025c869bc5cd7296d` (`v0.50.7-wasmvm2`) |
+| `burnt-labs/wasmd@v0.70.6-xion.1` | `CosmWasm/wasmd@v0.70.6` |
 
 Before a new mainnet fork tag replaces one of these mappings, this table must be
 updated in the same change to name that fork tag's upstream base tag or exact
